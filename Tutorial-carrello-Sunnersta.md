@@ -1,6 +1,6 @@
 # Pezzi da costruire
 
-I pezzi di cui avremo bisogno per costruire il carrello Sunnersta sono di 4 diverse tipologie.
+I pezzi di cui avremo bisogno per costruire il carrello Sunnersta sono 5.
 
 ![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/00_scheda%20pezzi%20per%20tutorial.png)
 
