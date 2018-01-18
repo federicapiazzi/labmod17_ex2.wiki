@@ -17,11 +17,11 @@ Il pezzo C é abbastanza complicato da realizzare se si vuole raggiungere un alt
 Si tratta di un ripiano in metallo realizzato piegando una lamiera. Ha dei buchi, dai quali ho cominciato a modellare.
 La modellazione è iniziata dopo uno studio dell'immagine sottostante.
 
-inserisco img
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/Immagine%20pezzo%20C.png?raw=true)
 
 Per assicurarmi di realizzare il pezzo proporzionatamente, ho utilizzato questa immagine di riferimento.
 
-inserisco img
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/ref/img_ripiano%20proporzioni.jpg?raw=true)
 
 Il pezzo finito è scaricabile [cliccando qui](https://github.com/federicapiazzi/labmod17_ex2/blob/master/model/components/868649_C_ripiano.max).
 
@@ -29,7 +29,7 @@ Il pezzo finito è scaricabile [cliccando qui](https://github.com/federicapiazzi
 
 Per la modellazione del pezzo D sono partita dall'immagine di riferimento sottostante.
 
-inserisco img
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/ref/img_ref%20lato.jpg?raw=true)
 
 Ho iniziato con un piano, partendo dal basso a sinistra. Con il piano ho iniziato a seguire l'andamento della struttura selezionando l'_edge_ da cui volevo proseguire con *move* e tenendo  premuto *shift*. 
 
