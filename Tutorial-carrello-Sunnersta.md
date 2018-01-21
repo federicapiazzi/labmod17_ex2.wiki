@@ -10,7 +10,7 @@ I pezzi A e B, ovvero le due tipologie di viti, sono disponibili nel repository 
 
 Le ho realizzate modificando quelle postate nello stesso repository da [Andrea Cerini](https://github.com/AndreaCerini).
 
-## C.
+# C.
 
 Il pezzo C é abbastanza complicato da realizzare se si vuole raggiungere un alto livello di precisione. 
 
@@ -25,7 +25,7 @@ Per assicurarmi di realizzare il pezzo proporzionatamente, ho utilizzato questa 
 
 Il pezzo finito è scaricabile [cliccando qui](https://github.com/federicapiazzi/labmod17_ex2/blob/master/model/components/868649_C_ripiano.max).
 
-### D.
+# D.
 
 Per la modellazione del pezzo D sono partita dall'immagine di riferimento sottostante.
 
@@ -88,6 +88,6 @@ Il risultato finale, dopo aver aggiunto la rota, è questo:
 
 ![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%2012.PNG?raw=true)
 
-## E.
+# E.
 
 Il pezzo E è facilmente modellabile seguendo la logica del pezzo D. Lo puoi trovare completato [qui](https://github.com/federicapiazzi/labmod17_ex2/blob/master/model/components/868649_F_manico.max).
