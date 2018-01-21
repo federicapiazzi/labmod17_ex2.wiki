@@ -64,3 +64,30 @@ Cancelliamo i _quads_ come mostrato in figura e con _bridge_ uniamo i lati dell'
 
 ![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%206.PNG?raw=true)
 
+Cancelliamo il _polygon_ dell'ottagono e selezioniamo i suoi lati. Con *shift* e *scale* premuti insieme creiamo un altro ottagono all'interno per fare in modo che i buchi siano definiti quando applicheremo il _turbosmooth_.
+
+Ho deciso di perfezionare alcuni punti della struttura per renderla meno carica di vertici e migliore per il_turbosmooth_, ad esempio come mostrato nella figura sottostante.
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%207.PNG?raw=true)
+
+Ora procediamo ad usare il comando *shell* per dare spessore.
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%208.PNG?raw=true)
+
+Infine applichiamo il *turbosmooth* con 2 iterazioni e _isoline display_.
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%209.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%2010.PNG?raw=true)
+
+Il pezzo C ha anche una ruota in fondo, che però ho modellato a parte ed in seguito aggiunto come xref. E' molto semplice da modellare, basta partire da un ottagono.
+La puoi scaricare [qui](https://github.com/federicapiazzi/labmod17_ex2/blob/master/model/components/868649_E_ruota.max).
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%2011.PNG?raw=true)
+
+Il risultato finale, dopo aver aggiunto la rota, è questo:
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%2012.PNG?raw=true)
+
+## E.
+
+Il pezzo E è facilmente modellabile seguendo la logica del pezzo D. Lo puoi trovare completato [qui](https://github.com/federicapiazzi/labmod17_ex2/blob/master/model/components/868649_F_manico.max).
