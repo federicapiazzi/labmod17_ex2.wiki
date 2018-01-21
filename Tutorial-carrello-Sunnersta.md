@@ -31,18 +31,36 @@ Per la modellazione del pezzo D sono partita dall'immagine di riferimento sottos
 
 ![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/ref/img_ref%20lato.jpg?raw=true)
 
-Ho iniziato con un piano, partendo dal basso a sinistra. Con il piano ho iniziato a seguire l'andamento della struttura selezionando l'_edge_ da cui volevo proseguire con *move* e tenendo  premuto *shift*. 
+Ho iniziato con un piano con 4 segmenti in larghezza, o _width segments_, partendo dal basso a sinistra. I 3 loop all'interno del piano permetteranno l'aggiunta successiva dei fori.
 
-Al termine di questo passaggio, ho inserito 3 loop facendoli correre lungo tutta la struttura. Questo permetterà l'aggiunta successiva dei fori.
+Converto il piano in _editable poly_ e inizio a seguire l'andamento della struttura selezionando gli _edges_ all'estremità superiore trascinandoli con *move* e tenendo  premuto *shift*. 
 
-Per realizzare i fori ho creato un cilindro di 8 edges, di cui ho rimosso tutti i _polygons eccetto la base. Ricorda di invertire la normale con _flip normals_.
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%201.PNG?raw=true)
 
-Ho scalato il poligono della dimensione dei buchi. 
+Seguo la struttura. 
 
-Ho copiato l'ottagono molte volte fino a disporne uno in corrispondenza di ogni foro.
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C1.1.PNG?raw=true)
+
+Per creare la seconda sbarra verticale aggiungo due loops come mostrato e faccio un _bridge_.
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C1.2.PNG?raw=true)
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%202.PNG?raw=true)
+
+Faccio la stessa cosa per le sbarre orizzontali.
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%203.PNG?raw=true)
+
+Per realizzare i fori ho creato un cilindro di 8 _edges_, di cui ho rimosso tutti i _polygons_ eccetto la base. Ricorda di invertire la normale con _flip normals_.
+
+Ho scalato il poligono della dimensione dei buchi e l'ho copiato molte volte fino a disporne uno in corrispondenza di ogni foro.
 
 Dopodichè ho aggiunto dei loop come mostrato in figura per ottenere i quattro _quads_ necessari all'inserimento degli ottagoni.
 
-inserisco img
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%205.PNG?raw=true)
 
 A questo punto selezioniamo la prima struttura che abbiamo creato e utilizziamo il comando *attach* per rendere la struttura e gli ottagoni parte dello stesso oggetto.
+
+Cancelliamo i _quads_ come mostrato in figura e con _bridge_ uniamo i lati dell'ottagono alla struttura.
+
+![](https://github.com/federicapiazzi/labmod17_ex2/blob/master/img/tutorial/C%206.PNG?raw=true)
+
